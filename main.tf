@@ -4,6 +4,6 @@ provider "aws" {
 resource "aws_instance" "test" {
   ami = "ami-00e801948462f718a"
   instance_type = "t3.micro"
-  tags = "my test"
+  tags = "my test2"
 }
  
